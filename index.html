@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ณัฐพล ผลเจริญ - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>ณัฐพล</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">หน้าแรก</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">เกี่ยวกับฉัน</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">ทักษะ</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">ผลงาน</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#journey" class="nav-link">เส้นทาง</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">ติดต่อ</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-video">
+            <video autoplay muted loop>
+                <source src="https://cdn.pixabay.com/vimeo/1234567890/tech-video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">ณัฐพล ผลเจริญ</h1>
+            <p class="hero-subtitle">นักพัฒนาที่พร้อมเรียนรู้และสร้างสรรค์</p>
+            <a href="#contact" class="cta-button">Contact Me</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="1.jpg" alt="ณัฐพล ผลเจริญ">
+                </div>
+                <div class="about-text">
+                    <p>ผมชื่อ ณัฐพล ผลเจริญ เป็นคนที่มีความมุ่งมั่นในการเรียนรู้สิ่งใหม่ๆ และพร้อมพัฒนาตัวเองให้เหมาะสมกับงานอยู่เสมอ ผมเป็นคนตรงต่อเวลา ตั้งใจทำงาน มีความขยันอดทน และมีน้ำใจต่อเพื่อนร่วมงานเสมอ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <p>สร้างโครงสร้างเว็บไซต์ที่ถูกต้องตามมาตรฐาน</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <p>ออกแบบและจัดแต่งเว็บไซต์ให้สวยงาม</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js-square"></i>
+                    <h3>JavaScript</h3>
+                    <p>เพิ่มความสามารถในการโต้ตอบของเว็บไซต์</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <h3>React</h3>
+                    <p>พัฒนาแอปพลิเคชันเว็บที่ทันสมัย</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <p>เขียนโปรแกรมและวิเคราะห์ข้อมูล</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>Database</h3>
+                    <p>จัดการและออกแบบฐานข้อมูล</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-card" data-modal="project1">
+                    <div class="portfolio-content">
+                        <div class="project-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3>เว็บไซต์ E-commerce</h3>
+                        <p>ระบบขายของออนไลน์ที่ครบครัน</p>
+                        <button class="learn-more-btn">ดูเพิ่มเติม</button>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-modal="project2">
+                    <div class="portfolio-content">
+                        <div class="project-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3>แอปจัดการงาน</h3>
+                        <p>ระบบจัดการงานและตารางเวลา</p>
+                        <button class="learn-more-btn">ดูเพิ่มเติม</button>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-modal="project3">
+                    <div class="portfolio-content">
+                        <div class="project-icon">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <h3>เว็บไซต์ Portfolio</h3>
+                        <p>เว็บไซต์แสดงผลงานส่วนตัว</p>
+                        <button class="learn-more-btn">ดูเพิ่มเติม</button>
+                    </div>
+                </div>
+                <div class="portfolio-card" data-modal="project4">
+                    <div class="portfolio-content">
+                        <div class="project-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>ระบบจัดการข้อมูล</h3>
+                        <p>ระบบจัดการข้อมูลลูกค้าและสินค้า</p>
+                        <button class="learn-more-btn">ดูเพิ่มเติม</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="journey" class="journey">
+        <div class="container">
+            <h2 class="section-title">My Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2020</div>
+                    <div class="timeline-content">
+                        <h3>เริ่มเรียนเขียนโปรแกรม</h3>
+                        <p>เริ่มต้นเรียนรู้การเขียนโปรแกรมด้วยภาษา Python และ HTML</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2021</div>
+                    <div class="timeline-content">
+                        <h3>สร้างโปรเจกต์แรก</h3>
+                        <p>พัฒนาเว็บไซต์แรกด้วย HTML, CSS และ JavaScript</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2022</div>
+                    <div class="timeline-content">
+                        <h3>เรียนรู้ Framework</h3>
+                        <p>เริ่มศึกษา React และ Node.js เพื่อพัฒนาแอปพลิเคชันที่ซับซ้อน</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2023</div>
+                    <div class="timeline-content">
+                        <h3>จบการศึกษาจากโรงเรียนบ้านเบิกวิทยาคม</h3>
+                        <p>สำเร็จการศึกษาระดับมัธยมศึกษาตอนปลาย</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>ที่อยู่</h3>
+                            <p>บ้านเลขที่ 23 หมู่ 3 ต.บ้านเบิก อ.ท่าวุ้ง จ.ลพบุรี</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>เบอร์โทรศัพท์</h3>
+                            <p>080-637-5152</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://facebook.com/Natthaphon.phoncharoen" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://instagram.com/nmaxtolc_I0" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="ชื่อของคุณ" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="อีเมลของคุณ" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="หัวข้อ" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="ข้อความของคุณ" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">ส่งข้อความ</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <div id="project1" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>เว็บไซต์ E-commerce</h2>
+            <img src="https://via.placeholder.com/600x400/3498db/ffffff?text=E-commerce+Website" alt="E-commerce Website">
+            <p>เว็บไซต์ขายของออนไลน์ที่พัฒนาด้วย React และ Node.js มีระบบจัดการสินค้า, ตะกร้าสินค้า, และการชำระเงิน</p>
+            <div class="modal-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Stripe API</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="project2" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>แอปจัดการงาน</h2>
+            <img src="https://via.placeholder.com/600x400/e74c3c/ffffff?text=Task+Manager" alt="Task Manager">
+            <p>แอปพลิเคชันจัดการงานและตารางเวลาที่ช่วยให้ผู้ใช้สามารถจัดระเบียบงานได้อย่างมีประสิทธิภาพ</p>
+            <div class="modal-tech">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Local Storage</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="project3" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>เว็บไซต์ Portfolio</h2>
+            <img src="https://via.placeholder.com/600x400/2ecc71/ffffff?text=Portfolio+Website" alt="Portfolio Website">
+            <p>เว็บไซต์แสดงผลงานส่วนตัวที่ออกแบบด้วย HTML, CSS และ JavaScript พร้อม Responsive Design</p>
+            <div class="modal-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="project4" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>ระบบจัดการข้อมูล</h2>
+            <img src="https://via.placeholder.com/600x400/f39c12/ffffff?text=Data+Management" alt="Data Management">
+            <p>ระบบจัดการข้อมูลลูกค้าและสินค้าที่พัฒนาด้วย Python และ Django</p>
+            <div class="modal-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">PostgreSQL</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
